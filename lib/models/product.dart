@@ -1,0 +1,13 @@
+class Product {
+  final String name;
+  final String price;
+  final String type;
+  final String image;
+
+  Product({
+    required this.name,
+    required this.price,
+    required this.type,
+    required this.image,
+  });
+}
